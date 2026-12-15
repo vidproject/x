@@ -26,9 +26,9 @@
     "image_ocr": {
       "analyzed": 21,
       "attempted": 21,
-      "cache_hits": 1534,
+      "cache_hits": 1542,
       "cost_estimate_usd": 0.0,
-      "generated_at": "2026-12-14T15:00:50Z",
+      "generated_at": "2026-12-15T11:36:34Z",
       "ocr_engine": "tesseract",
       "ocr_version": "tesseract 5.5.0",
       "row_count": 87251,
@@ -42,24 +42,22 @@
       "status_ok": 16
     },
     "keyframes": {
-      "attempted": 59,
-      "cache_hits": 151,
+      "attempted": 1,
+      "cache_hits": 210,
       "cost_estimate_usd": 0.0,
-      "extracted": 58,
+      "extracted": 1,
       "extractor_version": "ffmpeg-keyframes-v2",
-      "frame_count": 88250,
-      "generated_at": "2026-12-14T14:58:33Z",
-      "intra_run_dedup": 1,
+      "frame_count": 88258,
+      "generated_at": "2026-12-15T11:36:19Z",
       "row_count": 17574,
       "rows": 17574,
       "status_counts": {
-        "fetch-failed": 2,
+        "fetch-failed": 1,
         "ffmpeg-failed": 7,
-        "ok": 17559,
+        "ok": 17560,
         "video-too-large": 6
       },
-      "status_fetch-failed": 1,
-      "status_ok": 58
+      "status_ok": 1
     },
     "lexical": {
       "generated_at": "2026-12-14T14:37:30Z",
